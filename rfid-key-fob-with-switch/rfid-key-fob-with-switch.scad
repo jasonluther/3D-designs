@@ -13,8 +13,8 @@ $fn=100;
 // push fit pins
 
 // Generic: part, part holder
-antenna_diameter = 21; // 24
-antenna_height = 2.0; // 2.1
+antenna_diameter = 20; // 24
+antenna_height = 2.6; // 2.1
 switch_height = 4.05;
 switch_width = 12; //11.7
 
@@ -77,9 +77,9 @@ module switch_unit() {
   sz = 2.1;
   translate([x,y/2-sy/2,z/2-sz/2]) color("Black") cube([sx,sy,sz]);
   wx = switch_connector_depth+0.5;
-  wy = 6;
-  wz = 0.75;
-  translate([-wx,y/2-wy/2,z/2-wz/2]) color("LightSlateGray") cube([wx,wy,wz]);
+  wy = 9;
+  wz = 3;
+  translate([-wx,y/2-wy/2,z/2-wz/2]) color("Blue") cube([wx,wy,wz]);
   lx = switch_tab_d;
   ly = switch_tab_width;
   lz = z;
